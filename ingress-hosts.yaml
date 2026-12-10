@@ -17,3 +17,4 @@ ingressHosts:
   - graph-ad-reporter.morrisons.site
   - healthchecks.morrisons.site
   - graph-claude.morrisons.site
+  - traefik.morrisons.site
